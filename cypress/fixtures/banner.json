@@ -1,0 +1,121 @@
+ {
+        "bannerItems": [
+            {
+                "officeBannerCampaignModel": null,
+                "link": {
+                    "id": "CampaignBannerItem_0",
+                    "url": "https://www.gov.il/he/pages/benefits_and_concessions",
+                    "isExternal": true
+                },
+                "imgDesktop": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/benefits_for_reserve_servicemen_web.png",
+                    "alt": "אגף רישוי ופיקוח כלי ירייה הטבות והקלות לחיילי מילואים פעילים ",
+                    "copyrights": "",
+                    "description": null
+                },
+                "imgMobile": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/Mobile_benefits_for_reserve_servicemen.png",
+                    "alt": "אגף רישוי ופיקוח כלי ירייה הטבות והקלות לחיילי מילואים פעילים ",
+                    "copyrights": "",
+                    "description": null
+                }
+            },
+            {
+                "officeBannerCampaignModel": {
+                    "title": "הגישו עכשיו בקשה לנשיאת כלי ירייה פרטי",
+                    "subTitle": "ניתן להגיש בקשה גם ללא פנייה למוקד השירות",
+                    "buttonTitle": "להגשת בקשה לחצו כאן",
+                    "backgroundIsBlack": false
+                },
+                "link": {
+                    "id": "CampaignBannerItem_1",
+                    "url": "https://www.gov.il/he/service/issue_firearms_license_to_a_private_individual",
+                    "isExternal": true
+                },
+                "imgDesktop": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/home-new-size-2023 (1).png",
+                    "alt": "באנר שוטרים וכבאים",
+                    "copyrights": "",
+                    "description": null
+                },
+                "imgMobile": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/home-new-size-2023.png",
+                    "alt": "באנר שוטרים וכבאים",
+                    "copyrights": "",
+                    "description": null
+                }
+            },
+            {
+                "officeBannerCampaignModel": null,
+                "link": {
+                    "id": "CampaignBannerItem_2",
+                    "url": "https://www.gov.il/he/departments/Units/unit_municipal_policing",
+                    "isExternal": false
+                },
+                "imgDesktop": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/באנר שיטור עירוני ווב.png",
+                    "alt": "מערכי אכיפה מקומיים",
+                    "copyrights": "",
+                    "description": null
+                },
+                "imgMobile": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/באנר שיטור עירוני מובייל (340 x 200 פיקסל).png",
+                    "alt": "מערכי אכיפה עירוניים",
+                    "copyrights": "",
+                    "description": null
+                }
+            },
+            {
+                "officeBannerCampaignModel": null,
+                "link": {
+                    "id": "CampaignBannerItem_3",
+                    "url": "https://www.gov.il/he/departments/witness_protection_authority/govil-landing-page",
+                    "isExternal": true
+                },
+                "imgDesktop": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/הרשות להגנה על עדים ווב (1).png",
+                    "alt": "הרשות להגנה על עדים ווב",
+                    "copyrights": "",
+                    "description": null
+                },
+                "imgMobile": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/הרשות להגנה על עדים מובייל (340 x 200 פיקסל) (1).png",
+                    "alt": "הרשות להגנה על עדים מובייל",
+                    "copyrights": "",
+                    "description": null
+                }
+            },
+            {
+                "officeBannerCampaignModel": null,
+                "link": {
+                    "id": "CampaignBannerItem_4",
+                    "url": "https://www.gov.il/he/departments/Units/unit_land_law_enforcement_negev",
+                    "isExternal": true
+                },
+                "imgDesktop": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/minhelet.png",
+                    "alt": "מנהלת דרום אתר ",
+                    "copyrights": "",
+                    "description": null
+                },
+                "imgMobile": {
+                    "src": "/blobFolder/office/ministry_of_public_security/he/minhelet_mobile.png",
+                    "alt": "מנהלת דרום מובייל",
+                    "copyrights": "",
+                    "description": null
+                }
+            }
+        ],
+        "bannerCarouselOptionsModel": {
+            "autoPlay": true,
+            "playInterval": 8000
+        },
+        "campeinBannerGalleryAccesability": "שדה של תמונות מתחלפות מעבר בין התמונות על ידי לחיצה על טאב לחיצה על מקש אנטר תפתח את רכיב הנושא לחיצה על shift+tab מחזירה לתמונה הקודמת",
+        "resources": {
+            "button": "כפתור",
+            "movementBetween": "מעבר בין",
+            "slides": "שקופיות",
+            "outOf": "מתוך",
+            "playAndStop": "הפעל/השהה"
+        }
+    }

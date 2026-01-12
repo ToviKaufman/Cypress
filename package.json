@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "test": "set NO_PROXY=localhost && cypress run --browser chrome --project ./",
+    "cypress": "set NO_PROXY=localhost && cypress open"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cypress": "^15.8.2"
+  }
+}

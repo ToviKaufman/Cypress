@@ -1,36 +1,31 @@
-import HeaderSearch from '../pageObjects/HeaderSearch'
+import HeaderSearch from "../pageObjects/HeaderSearch";
 
-describe('Header Search – Gov.il', () => {
-
-  const headerSearch = new HeaderSearch()
+describe("Header Search – Gov.il", () => {
+  const headerSearch = new HeaderSearch();
 
   beforeEach(() => {
-    headerSearch.visit()
-  })
+    headerSearch.visit();
+  });
 
-  it('shows relevant results for a valid search value', () => {
+  it("shows relevant results for a valid search value", () => {
+    const searchValue = "מכס";
 
-    const searchValue = 'מכס'
+    headerSearch.typeSearchValue(searchValue);
+    headerSearch.allResultsShouldContain(searchValue);
+  });
 
-    headerSearch.typeSearchValue(searchValue)
-    headerSearch.allResultsShouldContain(searchValue)
-  })
+  it("shows no results for a non-existing value", () => {
+    const searchValue = "טקסט לא קיים";
 
-  it('shows no results for a non-existing value', () => {
+    headerSearch.typeSearchValue(searchValue);
+    headerSearch.resultsListHasNoResults(searchValue);
+  });
 
-    const searchValue = 'טקסט לא קיים';
+  it("shows pages that were previously visited", () => {
+    const pageTitle = "הוצאת רישיון נהיגה";
 
-    headerSearch.typeSearchValue(searchValue)
-    headerSearch.resultsListHasNoResults(searchValue)
-  })
-
-  it('shows pages that were previously visited', () => {
-
-    const pageTitle = 'הוצאת רישיון נהיגה';
-
-    headerSearch.visitNewDriverLicensePage()
-    headerSearch.visit()
-    headerSearch.pagesYouVisitedContains(pageTitle)
-  })
-
-})
+    headerSearch.visitNewDriverLicensePage();
+    headerSearch.navigateToHomePage();
+    headerSearch.pagesYouVisitedContains(pageTitle);
+  });
+});

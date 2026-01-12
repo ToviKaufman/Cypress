@@ -1,0 +1,339 @@
+{
+  "statusCode": 0,
+  "message": null,
+  "data": {
+    "sequence": 262,
+    "name": {
+      "he": "רשות האוכלוסין וההגירה",
+      "en": "Population and Immigration Authority",
+      "ar": "سلطة السكان والهجرة",
+      "ru": "Управление народонаселения и миграции"
+    },
+    "tags": [
+      "سلطة السكان",
+      "سلطة الهجرة",
+      "السكان والهجرة",
+      "سلطة السكان والهجرة",
+      "السكان",
+      "الهجرة",
+      "وزارة الداخلية",
+      "وزارة السكان",
+      "Управление по делам населения",
+      "Управление по делам иммиграции",
+      "Управление по делам населения и иммиграции",
+      "Население и иммиграция",
+      "Население",
+      "Иммиграция",
+      "Министерство внутренних дел",
+      "Внутренние дела",
+      "רשות האוכלוסין",
+      "רשות ההגירה",
+      "אוכלוסין והגירה",
+      "רשות האוכלסין",
+      "רשות האוכלוסין וההגרה",
+      "משרד האוכלסין וההגרה",
+      "אוכלוסין",
+      "אכלוסין",
+      "הגירה",
+      "משרד ההגרה",
+      "משרד הפנים",
+      "משרד הפנים והאוכלוסין",
+      "Population Authority",
+      "Immigration Authority",
+      "Population and Immigration",
+      "Population and Immigration Authority",
+      "Population Immigration Authority",
+      "Population",
+      "Immigration",
+      "Ministry of Interior",
+      "Interior Ministry"
+    ],
+    "categories": [
+      {
+        "sequence": 1038,
+        "name": {
+          "he": "תעודות זהות ודרכונים",
+          "en": "ID cards and passports",
+          "ar": "بطاقات هوية وجوازات سفر",
+          "ru": "Удостоверения личности и загранпаспорта"
+        },
+        "services": [
+          {
+            "sequence": 412010,
+            "name": {
+              "he": "בקשה לדרכון או לתעודת זהות ביומטריים ",
+              "en": "Application for a biometric passport or ID card",
+              "ar": "طلب جواز سفر أو بطاقة هوية بيومترية",
+              "ru": "Заявление на биометрический паспорт или удостоверение личности"
+            },
+            "appointmentCanBeMade": true
+          },
+          {
+            "sequence": 2141,
+            "name": {
+              "he": "בקשה לדרכון חירום (זמני)",
+              "en": "Application for emergency passport (temporary)",
+              "ar": "طلب للحصول على جواز سفر طارئ (مؤقت)",
+              "ru": "Заявление на оформление экстренного (временного) загранпаспорта"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2127,
+            "name": {
+              "he": "הפעלת תעודת זהות (ללא עלות)",
+              "en": "Activation of ID card (free of charge)",
+              "ar": "تفعيل بطاقة هوية (مجانًا)",
+              "ru": "Активация удостоверения личности (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2140,
+            "name": {
+              "he": "ספח חדש לתעודת זהות (ללא עלות)",
+              "en": "New appendix for ID card (free of charge)",
+              "ar": "ملحق جديد لبطاقة الهوية (مجانا)",
+              "ru": "Новый вкладыш к удостоверению личности (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          }
+        ]
+      },
+      {
+        "sequence": 1040,
+        "name": {
+          "he": "שינויים ועדכונים במרשם האוכלוסין",
+          "en": "Changes and updates in the population registry",
+          "ar": "التغييرات والتحديثات في سجل السكان",
+          "ru": "Изменения и обновления в реестре народонаселения"
+        },
+        "services": [
+          {
+            "sequence": 2129,
+            "name": {
+              "he": "שינוי מצב אישי עם בחירת שם משפחה ",
+              "en": "Change of personal status with chosing a last name",
+              "ar": "تغيير الحالة الشخصية مع اختيار اسم العائلة",
+              "ru": "Изменение семейного положения с выбором фамилии"
+            },
+            "appointmentCanBeMade": true
+          },
+          {
+            "sequence": 2122,
+            "name": {
+              "he": "שינוי שם פרטי",
+              "en": "Change of first name",
+              "ar": "تغيير الاسم الشخصي",
+              "ru": "Изменение имени"
+            },
+            "appointmentCanBeMade": true
+          },
+          {
+            "sequence": 2123,
+            "name": {
+              "he": "שינוי שם משפחה במרשם האוכלוסין",
+              "en": "Change of last name in the population registry",
+              "ar": "تغيير اسم العائلة في سجل السكان",
+              "ru": "Изменение фамилии в реестре народонаселения"
+            },
+            "appointmentCanBeMade": true
+          },
+          {
+            "sequence": 2124,
+            "name": {
+              "he": "שינוי פרטי לידה",
+              "en": "Change of birth details",
+              "ar": "تغيير تفاصيل الميلاد",
+              "ru": "Изменение сведений о рождении"
+            },
+            "appointmentCanBeMade": true
+          },
+          {
+            "sequence": 2107,
+            "name": {
+              "he": "בקשה לשינוי כתובת (ללא עלות)",
+              "en": "Application to change an address (free of charge)",
+              "ar": "طلب تغيير العنوان (مجانا)",
+              "ru": "Заявление на изменения адреса (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2109,
+            "name": {
+              "he": "שינוי כתובת למשלוח דואר",
+              "en": "Change of mailing address",
+              "ar": "تغيير العنوان البريدي",
+              "ru": "Изменение  адреса для получения почтовой корреспонденции"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2119,
+            "name": {
+              "he": "רישום שם הנולד - לילד שנולד בארץ (ללא עלות)",
+              "en": "Registration of a name of a newborn - for a child born in Israel (free of charge)",
+              "ar": "تسجيل اسم لمولود - لطفل مولود في إسرائيل (مجانا)",
+              "ru": "Регистрация имени при рождении - для ребенка, родившегося в Израиле (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2120,
+            "name": {
+              "he": "שינוי במצב אישי ללא בחירת שם משפחה",
+              "en": "Change in personal status without choosing a last name",
+              "ar": "تغيير في الأحوال الشخصية دون اختيار اسم العائلة",
+              "ru": "Изменение семейного положения без выбора фамилии"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2126,
+            "name": {
+              "he": "רישום במרשם האוכלוסין של ילדים שנולדו בחוץ לארץ",
+              "en": "Registration in the population registry of children born abroad",
+              "ar": "التسجيل في سجل السكان للأطفال المولودين في الخارج",
+              "ru": "Регистрация в реестре народонаселения детей, родившихся за границей"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2110,
+            "name": {
+              "he": "כתובת נוספת למשלוח דואר למבקש שטרם מלאו לו 18 שנה",
+              "en": "Additional mailing address for applicants under 18 years of age",
+              "ar": "عنوان بريدي إضافي للمتقدمين الذين تقل أعمارهم عن 18 عاما",
+              "ru": "Дополнительный  адрес для получения почтовой корреспонденции для заявителей, которым еще не исполнилось  18 лет"
+            },
+            "appointmentCanBeMade": false
+          }
+        ]
+      },
+      {
+        "sequence": 1041,
+        "name": {
+          "he": "אזרחות",
+          "en": "Nationality",
+          "ar": "جنسية",
+          "ru": "Гражданство"
+        },
+        "services": [
+          {
+            "sequence": 2125,
+            "name": {
+              "he": "תעודה המעידה על אזרחות ישראלית",
+              "en": "A certificate attesting an Israeli citizenship",
+              "ar": "شهادة تثبت الجنسية الإسرائيلية",
+              "ru": "Свидетельство, подтверждающее израильское гражданство"
+            },
+            "appointmentCanBeMade": false
+          }
+        ]
+      },
+      {
+        "sequence": 1042,
+        "name": {
+          "he": "תעודות",
+          "en": "Certificates",
+          "ar": "شهادات",
+          "ru": "Удостоверения свидетельства"
+        },
+        "services": [
+          {
+            "sequence": 2134,
+            "name": {
+              "he": "תעודת לידה לנולדים בישראל (ללא עלות)",
+              "en": "Birth certificate for newborns in Israel (free of charge)",
+              "ar": "شهادة الميلاد لمولودين في إسرائيل (مجانا)",
+              "ru": "Свидетельство о рождении для рожденных в Израиле (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2135,
+            "name": {
+              "he": "תעודת פטירה (ללא עלות)",
+              "en": "Death certificate (free of charge)",
+              "ar": "شهادة وفاة (مجانا)",
+              "ru": "Свидетельство о смерти (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2132,
+            "name": {
+              "he": "תמצית רישום ממרשם האוכלוסין (ללא עלות)",
+              "en": "Registration extract from the population registry (free of charge)",
+              "ar": "مستخرج التسجيل من سجل السكان (مجانا)",
+              "ru": "Выписка из реестра народонаселения (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2136,
+            "name": {
+              "he": "בירור פרטים על נוסע - כניסות ויציאות מהארץ (ללא עלות)",
+              "en": "Finding details about a passenger - arrivals and departures from the country (free of charge)",
+              "ar": "الاستفسار عن مسافر- الدخول إلى البلاد والخروج منها  (مجانًا)",
+              "ru": "Получение сведений о пассажире - прилет и вылет из Израиля (бесплатно)"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2137,
+            "name": {
+              "he": "איתור כתובת (מען)",
+              "en": "Finding an address",
+              "ar": "إيجاد عنوان",
+              "ru": "Поиск адреса"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2139,
+            "name": {
+              "he": "תעודת חיים",
+              "en": "Life certificate",
+              "ar": "شهادة الحياة",
+              "ru": "Справка о нахождении в живых"
+            },
+            "appointmentCanBeMade": false
+          },
+          {
+            "sequence": 2138,
+            "name": {
+              "he": "תעודה המעידה על שינוי שם",
+              "en": "Certificate attesting a change of name (free of charge)",
+              "ar": "شهادة تثبت تغيير الاسم (مجانا)",
+              "ru": "Свидетельство об изменении имени"
+            },
+            "appointmentCanBeMade": false
+          }
+        ]
+      },
+      {
+        "sequence": 1043,
+        "name": {
+          "he": "ביקורת גבולות",
+          "en": "Border control",
+          "ar": "مراقبة الحدود",
+          "ru": "Пограничный контроль"
+        },
+        "services": [
+          {
+            "sequence": 10009,
+            "name": {
+              "he": "הפקדת ערבות בנתב\"ג",
+              "en": "Depositing a guarantee in Ben Gurion Airport",
+              "ar": "إيداع الضمان في مطار بن غوريون",
+              "ru": "Заявление на оформление экстренного (временного) загранпаспорта"
+            },
+            "appointmentCanBeMade": true
+          }
+        ]
+      }
+    ]
+  }
+}
